@@ -12,4 +12,7 @@ Snip: `for` loop
 
 - Under the snippet, enter your minimalist rewrite.
 
+- Ideally, provide character-count for both versions. 
+https://charcounter.com/en/
+
 - Under that, explain which contextual language-features you used. 
