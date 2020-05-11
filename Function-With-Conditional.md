@@ -23,11 +23,19 @@ greetByName sName
         Say 'Hello ' sName
 ```
 
-or MAYBE
+or maybe
 51 chars
 
 ```
 greetByName sName
+    Say 'Hello ' sName
+    Say 'Hi'
+```
+or even
+51 chars
+
+```
+greetByName
     Say 'Hello ' sName
     Say 'Hi'
 ```
