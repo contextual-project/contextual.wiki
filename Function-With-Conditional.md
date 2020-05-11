@@ -32,7 +32,7 @@ greetByName sName
     Say 'Hi'
 ```
 or even
-51 chars
+45 chars
 
 ```
 greetByName
