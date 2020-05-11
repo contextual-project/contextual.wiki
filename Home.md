@@ -1,4 +1,4 @@
-## How to demonstrate a proposed a language attribute: 
+## How to propose a language attribute: 
 
 - Create a new page.
 
