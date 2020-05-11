@@ -12,6 +12,8 @@
 
 - Under the snippet, enter your minimalist rewrite.
 
+- Use code tags.
+
 - Ideally, provide character-count for both versions. 
 https://charcounter.com/en/
 
