@@ -39,3 +39,5 @@ greetByName
     Say 'Hello ' sName
     Say 'Hi'
 ```
+
+[[Category:Snippet]] 
