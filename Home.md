@@ -4,7 +4,7 @@
 
 - Name the page a succinct description of the coding pattern you're demonstrating. 
 
-- Prefix the page-title with "snip: ". Eg:
+- Prefix the page-title with "Snip: ". Eg:
 
 Snip: `for` loop
 
