@@ -35,6 +35,13 @@ greetByName
         Say 'Hello ' sName
         Say 'Hi'
 ````
+non-redundant action: 63 chars
+````
+greetByName
+    !isNull Say
+        'Hello ' sName
+        'Hi'
+````
 without boolean test: 53 chars
 ```
 greetByName sName
