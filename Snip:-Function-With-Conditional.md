@@ -58,11 +58,12 @@ greetByName
 **current fave**
 without parameters or redundant action
 **36 chars**
+````
 greetByName
     ! Say 
         'Hello ' sName
         'Hi'
-
+````
 
 # explanation
 
