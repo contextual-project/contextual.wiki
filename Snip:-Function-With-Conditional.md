@@ -40,4 +40,4 @@ greetByName
     Say 'Hi'
 ```
 
-[[Category:Snippet]] 
+[Category:Snippet]
