@@ -1,39 +1,47 @@
 Discuss this example here: https://github.com/orgs/contextual-contribs/teams/dream-team/discussions/1
 
-**Javascript (?)**
-189 chars
+Discuss this example here: https://github.com/orgs/contextual-contribs/teams/dream-team/discussions/1
 
+**Javascript**
+155 chars
 ```
-let greetByName = (possiblyNullName) => {
-    let optionName = Js.Nullable.toOption(possiblyNullName);
-    switch (optionName) {
-        | None => "Hi"
-        | Some(name) => "Hello " ++ name
+greetByName('Jack')
+
+function greetByName(sName) {
+    if (!sName) {
+        console.log ('Hi');
         }
+    else {
+        console.log ('Hello, ' + sName);
+        };
     };
 ```
 
 **contextual**
-62 chars
+with boolean test and parameter-list: 73 chars
 
 ```
+greetByName 'Jack'
+
 greetByName sName
-    isNull
-        Say 'Hi'
+    !isNull
         Say 'Hello ' sName
+        Say 'Hi'
 ```
-
-or maybe
-51 chars
-
+without parameter-list: 67 chars
+````
+greetByName
+    !isNull
+        Say 'Hello ' sName
+        Say 'Hi'
+````
+without boolean test: 53 chars
 ```
 greetByName sName
     Say 'Hello ' sName
     Say 'Hi'
 ```
-or even
-45 chars
-
+without test or parameters: 47 chars
 ```
 greetByName
     Say 'Hello ' sName
