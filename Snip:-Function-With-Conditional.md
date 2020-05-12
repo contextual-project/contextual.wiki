@@ -1,9 +1,10 @@
 Discuss this example here: https://github.com/orgs/contextual-contribs/teams/dream-team/discussions/1
 
 # code
+(counts: 1-character per indent)
 
 **Javascript**
-155 chars
+**105 chars**
 ```
 greetByName('Jack')
 
@@ -18,8 +19,7 @@ function greetByName(sName) {
 ```
 
 **contextual**
-with boolean test and parameter-list: 67 chars
-
+with boolean test and parameter-list
 ```
 greetByName 'Jack'
 
@@ -28,33 +28,41 @@ greetByName sName
         Say 'Hello ' sName
         Say 'Hi'
 ```
-without parameter-list: 61 chars
+without parameter-list
 ````
 greetByName
     !
         Say 'Hello ' sName
         Say 'Hi'
 ````
-non-redundant action: 57 chars
+non-redundant action
 ````
 greetByName sName
     ! Say
         'Hello ' sName
         'Hi'
 ````
-without boolean test: 53 chars
+without boolean test
 ```
 greetByName sName
     Say 'Hello ' sName
     Say 'Hi'
 ```
-without test, parameters, or redundant action: 43 chars
+without test, parameters, or redundant action
 ```
 greetByName
     Say 
         'Hello ' sName
         'Hi'
 ```
+**current fave**
+without parameters or redundant action
+**36 chars**
+greetByName
+    ! Say 
+        'Hello ' sName
+        'Hi'
+
 
 # explanation
 
