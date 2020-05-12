@@ -56,7 +56,9 @@ greetByName
         'Hi'
 ```
 **current fave**
+
 without parameters or redundant action
+
 **36 chars**
 ````
 greetByName
