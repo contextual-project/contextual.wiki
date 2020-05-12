@@ -37,7 +37,7 @@ greetByName
 ````
 non-redundant action: 63 chars
 ````
-greetByName
+greetByName sName
     !isNull Say
         'Hello ' sName
         'Hi'
@@ -48,11 +48,12 @@ greetByName sName
     Say 'Hello ' sName
     Say 'Hi'
 ```
-without test or parameters: 47 chars
+without test, parameters, or redundant action: 43 chars
 ```
 greetByName
-    Say 'Hello ' sName
-    Say 'Hi'
+    Say 
+        'Hello ' sName
+        'Hi'
 ```
 
 # explanation
