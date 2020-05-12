@@ -18,27 +18,27 @@ function greetByName(sName) {
 ```
 
 **contextual**
-with boolean test and parameter-list: 73 chars
+with boolean test and parameter-list: 67 chars
 
 ```
 greetByName 'Jack'
 
 greetByName sName
-    !isNull
+    !
         Say 'Hello ' sName
         Say 'Hi'
 ```
-without parameter-list: 67 chars
+without parameter-list: 61 chars
 ````
 greetByName
-    !isNull
+    !
         Say 'Hello ' sName
         Say 'Hi'
 ````
-non-redundant action: 63 chars
+non-redundant action: 57 chars
 ````
 greetByName sName
-    !isNull Say
+    ! Say
         'Hello ' sName
         'Hi'
 ````
