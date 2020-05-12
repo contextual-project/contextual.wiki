@@ -61,13 +61,14 @@ greetByName
 **Full contextual version**
 - `greetByName 'Jack'` No parens in the call. Totally superfluous.
 - Eliminate `function` keyword. Everything's a function/object, and you don't have to say it. it's assumed. Just get to the name. 
-- isNull returns a boolean, therefor it's obvious this is a switch. We don't have to say it. No `if` needed. It's a boolean statement. It's obviously an `if`. 
 - No curlies or parens. Indentation shows blocks. A label immediately followed by indented lines is obviously a function. (assure no conflict with other kinds of blocks-- most are prolly contextually-obvious)
-- No concatenation char needed. `Say 'Hello ' sName` is an obvious concatenation. Parser can assume that. 
 - Elimination of almost all punctuation. Only strings need to be indicated in this example. 
-- No `end sub` or closing curlies. A blank line after an indented block means: "end of function". 
-- 1st line of a block receives first thing passed to it from it's parent. In this case, it's parent is the function signature. By default, a function signature will pass the parameter to it's first child line (in this case, `isNull`). The `isNull` line is going to test what was passed to it by it's parent: either a string or a null. 
+- 1st line of a block receives first thing passed to it from it's parent. In this case, it's parent is the function signature. By default, a function signature will pass the incoming parameter to it's first child line (in this case, `!`). 
+- ! means "perform boolean test on whatever the parent line returned: either a string or a null. 
+- ! returns a boolean, therefor it's obvious this is a switch. We don't have to say it. No `if` needed. It's a boolean statement. It's obviously an `if`. 
 - All boolean tests execute true action first, false action second, by default. It's positional. (if JS parameters can be positional, then so can anything else be positional).  
+- No concatenation char needed. `Say 'Hello ' sName` is an obvious concatenation. Parser can assume that. 
+- No `end sub` or closing curlies. A blank line after an indented block means: "end of function". 
 
 
 **Without parameters**
