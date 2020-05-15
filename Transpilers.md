@@ -1,6 +1,19 @@
 Proposed methods to transpile context into JS. 
 
-SweetJS
+### Current Fave:
+[Sweet.JS](https://www.sweetjs.org/)
+
+https://youtu.be/dxaCWhDFAl4?t=591
+
+<pre>macro foo {
+    rule { $x plus $y } => {
+        $x + $y
+        }
+    }
+
+foo 5 plus 6</pre>
+
+### Others:
 
 https://eloquentjavascript.net/12_language.html
 
