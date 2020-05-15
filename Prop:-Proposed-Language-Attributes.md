@@ -51,6 +51,7 @@ Some initial proposals:
 - `log .name` - min `for` with objects: the item implied by the `for` statement is the implied object for dot-members inside the for loop.
 - Allow programmer to define a non-default comment char. Maybe `;` by default. 
 - `/` would also be nice. Non-ambiguous at start of line, but could be ambiguaous at end of a line, depending on what precedes it. 
+
 JS Classes:
 - get and set are expected to be defined in order, so you don't have to say get or set.
 - Default value is written after the member name.
